@@ -1,0 +1,5 @@
+Label,Dataset,Strategy,Total Steps,SLA Violations,SLA Violation Rate (%),Avg Utilisation (%),Peak Utilisation (%),Scale-Out Actions,Scale-In Actions,Total Scaling Actions,Avg Active Instances,Peak Active Instances,Total Cost (units),Prediction MAE
+Reactive (NASA),NASA HTTP,Reactive,1340,11,0.82,51.57,142.0,67,59,126,9.32,18,1261.9,N/A
+Predictive (NASA),NASA HTTP,Predictive,1340,3,0.22,48.4,107.18,5,5,10,1.45,2,195.6,9.8678
+Hybrid (NASA),NASA HTTP,Hybrid,1340,1,0.07,43.78,107.18,19,19,38,1.64,3,222.9,50.6315
+Hybrid (Google),Google Cluster,Hybrid,1340,0,0.0,4.52,37.01,0,0,0,1.0,1,134.0,4.5427

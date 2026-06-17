@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.venv/Scripts/python.exe -m jupyter kernelspec list)",
+      "Bash(.venv/Scripts/python.exe -m ipykernel --version)",
+      "Bash(.venv/Scripts/pip install *)",
+      "Bash(.venv/Scripts/python.exe -c \"import dateutil; print\\('dateutil OK:', dateutil.__version__\\)\")",
+      "Bash(.venv/Scripts/python.exe -c ' *)",
+      "Bash(python -c ' *)"
+    ]
+  }
+}
